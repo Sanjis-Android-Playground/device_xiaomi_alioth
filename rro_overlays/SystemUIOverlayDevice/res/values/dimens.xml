@@ -55,4 +55,7 @@
 
     <!-- Margin on the left side of the carrier text on Keyguard -->
     <dimen name="keyguard_carrier_text_margin">26dp</dimen>
+
+    <!-- Gap between display cutout and Liquid Island heads-up pill -->
+    <dimen name="liquid_island_cutout_gap">14dp</dimen>
 </resources>
